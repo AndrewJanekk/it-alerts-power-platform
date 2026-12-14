@@ -1,0 +1,5 @@
+[
+  { "name": "DNS-GOOGLE", "address": "8.8.8.8", "severity": "high" },
+  { "name": "DNS-CF", "address": "1.1.1.1", "severity": "medium" },
+  { "name": "FAKE-SRV-01", "address": "10.255.255.1", "severity": "high" }
+]
